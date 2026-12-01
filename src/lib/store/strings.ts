@@ -1,6 +1,6 @@
 // All store UI text, so Hindi can be added later without touching components.
 export const strings = {
-	brand: 'Aggarwal Kart',
+	brand: 'Book Store',
 	tagline: 'School books, uniforms and stationery, delivered across India',
 	nav: {
 		label: 'Main',
